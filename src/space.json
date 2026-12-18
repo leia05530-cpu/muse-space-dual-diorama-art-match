@@ -1,0 +1,8 @@
+{
+  "description": "双房间箱庭：两房间来回、世界名画记忆翻牌、占卜杂学聊天。",
+  "entry": "client/dist/index.html",
+  "name": "双箱庭名画翻牌",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "dual-diorama-art-match"
+}
